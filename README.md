@@ -2,7 +2,7 @@
 
 Proyecto final · **COM-12101 Bases de Datos** · Departamento Académico de Computación · agosto–diciembre 2026
 
-**Emiliano Santes Gómez** · Clave única: **224081** · GitHub: [esgsantes-hue](https://github.com/esgsantes-hue)
+**Emiliano Santes Gómez** · Clave única: **000224081** · GitHub: [esgsantes-hue](https://github.com/esgsantes-hue)
 
 **Presentación final:** [PDF de 20 diapositivas](docs/presentacion/presentacion.pdf) · [verla aquí en el README](#9-presentación-final)
 
