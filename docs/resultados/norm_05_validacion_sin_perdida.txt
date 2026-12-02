@@ -1,0 +1,25 @@
+                componente                 | filas_inventadas | filas_perdidas |  resultado  
+-------------------------------------------+------------------+----------------+-------------
+ estudio ⋈ organizacion                    |                0 |              0 | sin pérdida
+ estudio_condicion ⋈ condicion             |                0 |              0 | sin pérdida
+ estudio_intervencion ⋈ intervencion       |                0 |              0 | sin pérdida
+ estudio_colaborador ⋈ organizacion        |                0 |              0 | sin pérdida
+ estudio_fase                              |                0 |              0 | sin pérdida
+ estudio_grupo_edad                        |                0 |              0 | sin pérdida
+ estudio_rol_enmascarado                   |                0 |              0 | sin pérdida
+ identificador_secundario                  |                0 |              0 | sin pérdida
+ medida_resultado                          |                0 |              0 | sin pérdida
+ documento                                 |                0 |              0 | sin pérdida
+ estudio_sede ⋈ sede ⋈ pais                |                0 |              0 | sin pérdida
+ sede_mexico ⋈ ciudad ⋈ entidad_federativa |                0 |              0 | sin pérdida
+(12 rows)
+
+                   hecho                   | copias_en_tabla_plana | copias_en_4nf 
+-------------------------------------------+-----------------------+---------------
+ clase del patrocinador                    |                  5884 |           990
+ nombre de la condición                    |                  9351 |          3730
+ nombre de la intervención (tipo + nombre) |                 13043 |          6965
+ texto de la sede                          |                537030 |        305309
+ ciudad y entidad de cada sede mexicana    |                 19921 |           194
+(5 rows)
+

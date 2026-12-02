@@ -1,0 +1,15 @@
+# Datos: se versiona el snapshot comprimido (.csv.gz); el CSV se regenera
+data/raw/ctg_estudios_mexico.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Entorno y editores
+.env
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,41 @@
+ posicion |      ciudad      |     entidad      | estudios | pct_estudios_mx 
+----------+------------------+------------------+----------+-----------------
+        1 | Ciudad de México | Ciudad de México |     3520 |            59.8
+        2 | Monterrey        | Nuevo León       |     1903 |            32.3
+        3 | Guadalajara      | Jalisco          |     1851 |            31.5
+        4 | Chihuahua        | Chihuahua        |      650 |            11.0
+        5 | Mérida           | Yucatán          |      586 |            10.0
+        6 | San Luis Potosí  | San Luis Potosí  |      573 |             9.7
+        7 | Aguascalientes   | Aguascalientes   |      511 |             8.7
+        8 | Zapopan          | Jalisco          |      405 |             6.9
+        9 | León             | Guanajuato       |      385 |             6.5
+       10 | Durango          | Durango          |      378 |             6.4
+       11 | Xalapa           | Veracruz         |      375 |             6.4
+       12 | Cuernavaca       | Morelos          |      354 |             6.0
+(12 rows)
+
+    sector    | participaciones_sede_mx | anonimizadas | pct_anonimizadas 
+--------------+-------------------------+--------------+------------------
+ Industria    |                   17420 |         9789 |             56.2
+ No industria |                    2501 |           58 |              2.3
+(2 rows)
+
+ posicion |                             institucion                             |     entidad      | estudios 
+----------+---------------------------------------------------------------------+------------------+----------
+        1 | Instituto Nacional de Ciencias Medicas y Nutricion Salvador Zubiran | Ciudad de México |      208
+        2 | Hospital Universitario "Dr. Jose Eleuterio Gonzalez"                | Nuevo León       |      190
+        3 | Instituto Nacional de Cancerologia                                  | Ciudad de México |      106
+        4 | Instituto Nacional de Cardiologia Ignacio Chavez                    | Ciudad de México |       71
+        5 | Clinstile, S.A. de C.V.                                             | Ciudad de México |       64
+        6 | Hospital Civil de Guadalajara Fray Antonio Alcalde                  | Jalisco          |       55
+        7 | Hospital General de México                                          | Ciudad de México |       55
+        8 | Hospital Central Dr. Ignacio Morones Prieto                         | San Luis Potosí  |       48
+        9 | Hospital Infantil de Mexico Federico Gomez                          | Ciudad de México |       48
+       10 | Clinical Research Institute S.C.                                    | Estado de México |       44
+       11 | Instituto de Investigaciones Aplicadas a la Neurociencia A.C.       | Durango          |       39
+       12 | Arké SMO S.A de C.V                                                 | Veracruz         |       38
+       13 | Instituto Mexicano del Seguro Social                                | Ciudad de México |       38
+       14 | Instituto Nacional de Pediatria                                     | Ciudad de México |       38
+       15 | FAICIC S. de R.L. de C.V.                                           | Veracruz         |       37
+(15 rows)
+

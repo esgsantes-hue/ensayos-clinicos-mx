@@ -1,0 +1,29 @@
+          tabla           | filas  
+--------------------------+--------
+ ciudad                   |    194
+ clase_organizacion       |      9
+ condicion                |   3730
+ documento                |   2422
+ entidad_federativa       |     33
+ estatus_estudio          |     14
+ estudio                  |   5884
+ estudio_colaborador      |   2319
+ estudio_condicion        |   9351
+ estudio_fase             |   5473
+ estudio_grupo_edad       |  11136
+ estudio_intervencion     |  13043
+ estudio_rol_enmascarado  |   8752
+ estudio_sede             | 537030
+ fase                     |      6
+ grupo_edad               |      3
+ identificador_secundario |  10188
+ intervencion             |   6965
+ medida_resultado         |  64111
+ organizacion             |   1819
+ pais                     |    155
+ sede                     | 305309
+ sede_mexico              |  11468
+ tipo_estudio             |      3
+ tipo_intervencion        |     11
+(25 rows)
+

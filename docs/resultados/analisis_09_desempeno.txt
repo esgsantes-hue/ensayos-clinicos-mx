@@ -1,0 +1,28 @@
+    sector    | fase_mayor | cerrados | sin_completar | pct_sin_completar | mediana_meses_completados 
+--------------+------------+----------+---------------+-------------------+---------------------------
+ Industria    | Fase 1     |      117 |            10 |               8.5 |                         3
+ Industria    | Fase 2     |      565 |           117 |              20.7 |                        27
+ Industria    | Fase 3     |     1878 |           286 |              15.2 |                        38
+ Industria    | Fase 4     |      213 |            16 |               7.5 |                        27
+ No industria | Fase 1     |       20 |             2 |              10.0 |                      16.5
+ No industria | Fase 2     |      140 |            22 |              15.7 |                        23
+ No industria | Fase 3     |      161 |            36 |              22.4 |                        17
+ No industria | Fase 4     |      119 |            18 |              15.1 |                        23
+(8 rows)
+
+ cuartil | desde | hasta | estudios | pct_terminados 
+---------+-------+-------+----------+----------------
+       1 |     1 |    84 |      932 |           14.4
+       2 |    84 |   303 |      932 |           15.0
+       3 |   304 |   759 |      931 |           11.2
+       4 |   760 | 63227 |      931 |           12.4
+(4 rows)
+
+ meses | pct_estudios_que_duran_a_lo_mas 
+-------+---------------------------------
+    12 |                            21.2
+    24 |                            45.1
+    36 |                            62.1
+    60 |                            82.5
+(4 rows)
+

@@ -1,0 +1,36 @@
+  periodo  | posicion |                   area                   | estudios | pct_periodo | cambio_posicion 
+-----------+----------+------------------------------------------+----------+-------------+-----------------
+ 2000-2009 |        1 | Metabolismo, endocrino y nutrición       |      249 |        19.6 |                
+ 2000-2009 |        2 | Oncología                                |      211 |        16.6 |                
+ 2000-2009 |        3 | Cardiovascular                           |      154 |        12.1 |                
+ 2000-2009 |        4 | Neurología y salud mental                |      153 |        12.0 |                
+ 2000-2009 |        5 | Infecciosas y vacunas                    |      117 |         9.2 |                
+ 2000-2009 |        5 | Inmunología, reumatología y dermatología |      117 |         9.2 |                
+ 2000-2009 |        6 | Oftalmología                             |       55 |         4.3 |                
+ 2000-2009 |        7 | Respiratorias                            |       47 |         3.7 |                
+ 2000-2009 |        8 | Renal y urología                         |       37 |         2.9 |                
+ 2000-2009 |        9 | Salud de la mujer y perinatal            |       33 |         2.6 |                
+ 2000-2009 |        9 | Digestivo, hepático y bucal              |       33 |         2.6 |                
+ 2000-2009 |       10 | Músculo-esquelético                      |       29 |         2.3 |                
+ 2010-2019 |        1 | Metabolismo, endocrino y nutrición       |      448 |        17.7 |               0
+ 2010-2019 |        2 | Oncología                                |      404 |        15.9 |               0
+ 2010-2019 |        3 | Inmunología, reumatología y dermatología |      364 |        14.4 |               2
+ 2010-2019 |        4 | Infecciosas y vacunas                    |      246 |         9.7 |               1
+ 2010-2019 |        5 | Neurología y salud mental                |      226 |         8.9 |              -1
+ 2010-2019 |        6 | Cardiovascular                           |      191 |         7.5 |              -3
+ 2010-2019 |        7 | Respiratorias                            |      147 |         5.8 |               0
+ 2010-2019 |        8 | Oftalmología                             |       92 |         3.6 |              -2
+ 2010-2019 |        9 | Digestivo, hepático y bucal              |       91 |         3.6 |               0
+ 2010-2019 |       10 | Renal y urología                         |       87 |         3.4 |              -2
+ 2020-2026 |        1 | Oncología                                |      396 |        16.9 |               1
+ 2020-2026 |        2 | Metabolismo, endocrino y nutrición       |      327 |        14.0 |              -1
+ 2020-2026 |        3 | Neurología y salud mental                |      264 |        11.3 |               2
+ 2020-2026 |        4 | Inmunología, reumatología y dermatología |      246 |        10.5 |              -1
+ 2020-2026 |        5 | COVID-19                                 |      207 |         8.9 |                
+ 2020-2026 |        6 | Cardiovascular                           |      187 |         8.0 |               0
+ 2020-2026 |        7 | Respiratorias                            |      135 |         5.8 |               0
+ 2020-2026 |        8 | Infecciosas y vacunas                    |      134 |         5.7 |              -4
+ 2020-2026 |        9 | Renal y urología                         |       89 |         3.8 |               1
+ 2020-2026 |       10 | Oftalmología                             |       82 |         3.5 |              -2
+(32 rows)
+

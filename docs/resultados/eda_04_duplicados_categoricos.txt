@@ -1,0 +1,62 @@
+                 clave                 | grafias |                                   variantes                                   | estudios 
+---------------------------------------+---------+-------------------------------------------------------------------------------+----------
+ universidad autonoma de queretaro     |       2 | Universidad Autonoma de Queretaro ‖ Universidad Autónoma de Querétaro         |        9
+ jose ivan rodriguez de molina serrano |       2 | JOSE IVAN RODRIGUEZ DE MOLINA SERRANO ‖ Jose Ivan Rodriguez de Molina Serrano |        2
+(2 rows)
+
+                                      clave                                       | grafias |                                                                               variantes                                                                               | apariciones 
+----------------------------------------------------------------------------------+---------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------
+ universidad autonoma de queretaro                                                |       2 | Universidad Autonoma de Queretaro ‖ Universidad Autónoma de Querétaro                                                                                                 |          13
+ pedro julian flores moreno                                                       |       2 | Pedro Julian Flores Moreno ‖ Pedro Julián Flores Moreno                                                                                                               |           4
+ facultad de estudios superiores zaragoza universidad nacional autonoma de mexico |       2 | Facultad de Estudios Superiores Zaragoza, Universidad Nacional Autónoma de Mexico ‖ Facultad de Estudios Superiores Zaragoza, Universidad Nacional Autónoma de México |           2
+ hospital espanol veracruz                                                        |       2 | Hospital Espanol Veracruz ‖ Hospital Español Veracruz                                                                                                                 |           2
+ centro de retina medica y quirurgica s c                                         |       2 | Centro de Retina Medica y Quirurgica S.C. ‖ Centro de Retina Médica y Quirúrgica S.C.                                                                                 |           2
+ jose ivan rodriguez de molina serrano                                            |       2 | JOSE IVAN RODRIGUEZ DE MOLINA SERRANO ‖ Jose Ivan Rodriguez de Molina Serrano                                                                                         |           2
+ instituto de salud del estado de mexico                                          |       2 | Instituto de Salud del Estado de Mexico ‖ Instituto de Salud del Estado de México                                                                                     |           2
+ fabian rojas larios                                                              |       2 | Fabian Rojas Larios ‖ Fabián Rojas Larios                                                                                                                             |           2
+(8 rows)
+
+                 clave                  | grafias |                                                                                                        variantes                                                                                                        | apariciones 
+----------------------------------------+---------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------
+ diabetes mellitus type 2               |       3 | Diabetes Mellitus - Type 2 ‖ Diabetes Mellitus Type 2 ‖ Diabetes Mellitus, Type 2                                                                                                                                       |         233
+ rheumatoid arthritis                   |       2 | RheumatoId Arthritis ‖ Rheumatoid Arthritis                                                                                                                                                                             |         147
+ covid 19                               |       5 | COVID - 19 ‖ COVID 19 ‖ COVID-19 ‖ Covid 19 ‖ Covid-19                                                                                                                                                                  |          93
+ non small cell lung cancer             |       4 | Non Small Cell Lung Cancer ‖ Non Small-cell Lung Cancer ‖ Non-Small Cell Lung Cancer ‖ Non-small Cell Lung Cancer                                                                                                       |          68
+ covid19                                |       2 | COVID19 ‖ Covid19                                                                                                                                                                                                       |          52
+ diabetes mellitus                      |       2 | DIABETES MELLITUS ‖ Diabetes Mellitus                                                                                                                                                                                   |          36
+ heart failure                          |       2 | Heart Failure ‖ Heart Failure.                                                                                                                                                                                          |          34
+ carcinoma non small cell lung          |       3 | Carcinoma, Non-Small-Cell Lung ‖ Carcinoma, Non-small-cell Lung ‖ Carcinoma，Non-Small-Cell Lung                                                                                                                        |          32
+ hiv                                    |       2 | HIV ‖ Hiv                                                                                                                                                                                                               |          30
+ diabetic retinopathy                   |       2 | DIABETIC RETINOPATHY ‖ Diabetic Retinopathy                                                                                                                                                                             |          20
+ acute lymphoblastic leukemia           |       2 | Acute Lymphoblastic Leukemia ‖ Acute Lymphoblastic Leukemia.                                                                                                                                                            |          15
+ colitis ulcerative                     |       2 | Colitis Ulcerative ‖ Colitis, Ulcerative                                                                                                                                                                                |          14
+ non small cell lung cancer nsclc       |       6 | Non Small Cell Lung Cancer (NSCLC) ‖ Non Small Cell Lung Cancer NSCLC ‖ Non-Small Cell Lung Cancer (NSCLC) ‖ Non-small Cell Lung Cancer (NSCLC) ‖ Non-small Cell Lung Cancer NSCLC ‖ Non-small-cell Lung Cancer (NSCLC) |          14
+ prediabetes                            |       2 | PreDiabetes ‖ Prediabetes                                                                                                                                                                                               |          14
+ vitamin d deficiency                   |       2 | Vitamin D Deficiency ‖ Vitamin d Deficiency                                                                                                                                                                             |          13
+ dermatitis atopic                      |       2 | Dermatitis Atopic ‖ Dermatitis, Atopic                                                                                                                                                                                  |          13
+ sars cov 2                             |       3 | SARS-CoV 2 ‖ SARS-CoV-2 ‖ Sars Cov 2                                                                                                                                                                                    |          12
+ diffuse large b cell lymphoma          |       3 | Diffuse Large B Cell Lymphoma ‖ Diffuse Large B-Cell Lymphoma ‖ Diffuse Large B-cell Lymphoma                                                                                                                           |          12
+ macular edema                          |       2 | MACULAR EDEMA ‖ Macular Edema                                                                                                                                                                                           |          12
+ copd                                   |       2 | COPD ‖ Copd                                                                                                                                                                                                             |          11
+ metabolic syndrome x                   |       2 | Metabolic Syndrome X ‖ Metabolic Syndrome x                                                                                                                                                                             |          11
+ relapsing remitting multiple sclerosis |       4 | Relapsing Remitting Multiple Sclerosis ‖ Relapsing- Remitting Multiple Sclerosis ‖ Relapsing-Remitting Multiple Sclerosis ‖ Relapsing-remitting Multiple Sclerosis                                                      |          11
+ small cell lung cancer                 |       3 | Small Cell Lung Cancer ‖ Small-Cell Lung Cancer ‖ Small-cell Lung Cancer                                                                                                                                                |          10
+ multiple sclerosis relapsing remitting |       2 | Multiple Sclerosis Relapsing Remitting ‖ Multiple Sclerosis, Relapsing-Remitting                                                                                                                                        |          10
+ end stage renal disease                |       4 | END STAGE RENAL DISEASE ‖ End Stage Renal Disease ‖ End-Stage Renal Disease ‖ End-stage Renal Disease                                                                                                                   |           9
+(25 rows)
+
+    atributo    | grafias_distintas | tras_unificar 
+----------------+-------------------+---------------
+ condiciones    |              4051 |          3929
+ organizaciones |              1829 |          1821
+(2 rows)
+
+    columna    | estudios_con_repetidos | elementos_sobrantes 
+---------------+------------------------+---------------------
+ collaborators |                      0 |                   0
+ conditions    |                      0 |                   0
+ interventions |                    309 |                 636
+ locations     |                     72 |                 224
+ other_ids     |                     71 |                  87
+(5 rows)
+

@@ -1,0 +1,31 @@
+   fase_mayor    | industria | no_industria | pct_industria | pct_no_industria 
+-----------------+-----------+--------------+---------------+------------------
+ Fase 1 temprana |         4 |           14 |           0.1 |              0.9
+ Fase 1          |       130 |           33 |           3.6 |              2.1
+ Fase 2          |       675 |          240 |          18.5 |             15.2
+ Fase 3          |      2476 |          256 |          67.9 |             16.2
+ Fase 4          |       225 |          193 |           6.2 |             12.2
+ Sin fase        |       137 |          848 |           3.8 |             53.5
+(6 rows)
+
+    sector    | intervencionales | pct_aleatorizados | pct_doble_ciego_o_mas | pct_ambos | mediana_participantes 
+--------------+------------------+-------------------+-----------------------+-----------+-----------------------
+ Industria    |             3647 |              83.6 |                  63.0 |      62.4 |                   445
+ No industria |             1584 |              77.9 |                  41.7 |      41.0 |                    60
+(2 rows)
+
+                tipo_intervencion                | estudios_industria | estudios_no_industria 
+-------------------------------------------------+--------------------+-----------------------
+ Fármaco                                         |               3314 |                   695
+ Otra                                            |                292 |                   466
+ Biológico (vacunas, anticuerpos, hemoderivados) |                429 |                    62
+ Procedimiento o cirugía                         |                 52 |                   244
+ Dispositivo médico                              |                130 |                   148
+ Suplemento alimenticio                          |                 27 |                   219
+ Intervención conductual                         |                 11 |                   207
+ Prueba diagnóstica                              |                 13 |                    83
+ Producto combinado                              |                 20 |                    28
+ Radiación                                       |                 18 |                    20
+ Intervención genética                           |                  3 |                     7
+(11 rows)
+

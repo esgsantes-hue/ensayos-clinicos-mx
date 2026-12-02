@@ -1,0 +1,27 @@
+ anio | estudios | covid | pct_covid | no_covid | cambio_no_covid 
+------+----------+-------+-----------+----------+-----------------
+ 2018 |      326 |     0 |       0.0 |      326 |                
+ 2019 |      307 |     0 |       0.0 |      307 |             -19
+ 2020 |      366 |   126 |      34.4 |      240 |             -67
+ 2021 |      353 |    54 |      15.3 |      299 |              59
+ 2022 |      307 |    17 |       5.5 |      290 |              -9
+ 2023 |      314 |     3 |       1.0 |      311 |              21
+ 2024 |      313 |     3 |       1.0 |      310 |              -1
+ 2025 |      273 |     3 |       1.1 |      270 |             -40
+(8 rows)
+
+    sector    |   fase_mayor    | estudios 
+--------------+-----------------+----------
+ Industria    | Fase 3          |       49
+ Industria    | Fase 2          |       17
+ Industria    | Sin fase        |        7
+ Industria    | Fase 1          |        3
+ Industria    | Fase 1 temprana |        1
+ No industria | Sin fase        |       67
+ No industria | Fase 3          |       30
+ No industria | Fase 2          |       23
+ No industria | Fase 1          |        5
+ No industria | Fase 4          |        3
+ No industria | Fase 1 temprana |        2
+(11 rows)
+

@@ -1,0 +1,30 @@
+         columna         | fecha_minima | fecha_maxima | formato_dia | formato_mes | nulos | en_el_futuro 
+-------------------------+--------------+--------------+-------------+-------------+-------+--------------
+ start_date              | 1977-01-01   | 2028-01-01   |        3837 |        2024 |    23 |           12
+ completion_date         | 1999-09-01   | 2075-04-30   |        3605 |        2177 |   102 |          919
+ primary_completion_date | 1999-09-01   | 2074-04-30   |        3642 |        2111 |   131 |          678
+ first_posted            | 2001-08-31   | 2026-12-01   |        5884 |           0 |     0 |            0
+ last_update_posted      | 2005-06-24   | 2026-12-01   |        5884 |           0 |     0 |            0
+ results_first_posted    | 2009-03-16   | 2026-11-24   |        2338 |           0 |  3546 |            0
+(6 rows)
+
+   extremo    | nct_number  | start_date |    study_status    |                                 titulo                                 
+--------------+-------------+------------+--------------------+------------------------------------------------------------------------
+ más antiguo  | NCT03654222 | 1977-01-01 | COMPLETED          | The Long-term Success of Cardiovascular Surgery in Takayasu Arteritis
+ más antiguo  | NCT04557345 | 1990-01-01 | COMPLETED          | Evaluation of the Inflammatory Response in Post-operated Aortic Valve 
+ más antiguo  | NCT00670319 | 1994-11    | COMPLETED          | Comparison of Raloxifene Hydrochloride and Placebo in the Treatment of
+ más reciente | NCT07326059 | 2028-01    | NOT_YET_RECRUITING | Safety and Outcomes of MUSE Stem Cell Therapy in Individuals With Trau
+ más reciente | NCT07935733 | 2027-12-01 | RECRUITING         | Blood Biomarkers for Prognostic Stratification in Guillain-Barré Syndr
+ más reciente | NCT07965971 | 2027-05    | NOT_YET_RECRUITING | Creatine and Exercise as Therapies for Early Alzheimer's Disease in Me
+(6 rows)
+
+ decada | estudios 
+--------+----------
+   1970 |        1
+   1990 |       11
+   2000 |     1255
+   2010 |     2469
+   2020 |     2125
+        |       23
+(6 rows)
+

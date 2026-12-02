@@ -1,0 +1,161 @@
+                         regla                         | casos 
+-------------------------------------------------------+-------
+ Fin del estudio anterior a su inicio                  |     0
+ Fin primario posterior al fin del estudio             |     0
+ Resultados publicados antes de registrar el estudio   |     0
+ Última actualización anterior al registro             |     0
+ COMPLETED con fecha de fin en el futuro               |     0
+ RECRUITING / NOT_YET_RECRUITING con fin ya vencido    |    68
+ NOT_YET_RECRUITING con inicio en el pasado            |    50
+ WITHDRAWN (retirado) con participantes > 0            |     1
+ COMPLETED con 0 participantes                         |     0
+ Estudio observacional con fase clínica asignada       |     0
+ Sexo FEMALE y condición de próstata                   |     0
+ Sexo MALE y condición ginecológica / embarazo         |     0
+ Masking con nivel pero sin roles enmascarados         |   142
+ Texto con caracteres mal codificados (mojibake Ã / Â) |    57
+(14 rows)
+
+ nct_number  |                         nombre                         |           tipos           
+-------------+--------------------------------------------------------+---------------------------
+ NCT00848354 | Phase 1                                                | BIOLOGICAL, DRUG
+ NCT00902512 | Blood samples for the analysis of sildenafil in plasma | DRUG, OTHER
+ NCT01318941 | Ranibizumab                                            | DRUG, OTHER
+ NCT01393639 | prednisone                                             | DRUG, OTHER
+ NCT01556685 | Blood Sample                                           | GENETIC, OTHER
+ NCT07691970 | Anifrolumab                                            | COMBINATION_PRODUCT, DRUG
+(6 rows)
+
+ componentes | sedes_mx 
+-------------+----------
+           2 |      703
+           3 |     2860
+           4 |     7441
+           5 |     7587
+           6 |      722
+           7 |      127
+           8 |      475
+           9 |       10
+          10 |        6
+          12 |        1
+(10 rows)
+
+                  token                   | sedes 
+------------------------------------------+-------
+ Mexico City                              |  3804
+ México                                   |   670
+ State of Mexico                          |   179
+ Distrito Federal                         |   157
+ Mexico CITY (federal District)           |   150
+ D.F.                                     |   118
+ Mexicali                                 |    65
+ D.f.                                     |    57
+ Mexico                                   |    46
+ Estado de México                         |    29
+ D.F                                      |    28
+ Mexico DF                                |    26
+ Federal District                         |    24
+ DF                                       |    21
+ México DF                                |    16
+ México D.F.                              |    15
+ D. F.                                    |    12
+ Mexico City DF                           |     7
+ Mex Ctity                                |     6
+ México City                              |     5
+ Distrito Fededral                        |     5
+ Edo de Mexico                            |     5
+ Mexico Distrito Federal                  |     5
+ Mexico CP                                |     4
+ Distrito F                               |     4
+ Estado de Mexico                         |     4
+ Edo. de México                           |     4
+ D. F                                     |     4
+ Edo de Mex                               |     3
+ Mexico Ctiy                              |     3
+ Mexico D F                               |     3
+ México D.F                               |     3
+ EMEX                                     |     3
+ Ciudad de México                         |     3
+ D F                                      |     2
+ Mor. México                              |     2
+ CDMX                                     |     2
+ EMEX52140                                |     2
+ Ciudad de Mexico CDMX (Mexico City)      |     2
+ New Mexico                               |     2
+ Mexico Df                                |     2
+ Cities in Mexico                         |     2
+ RM Pharmamexico CITY                     |     2
+ Ciudad de Mexcio                         |     2
+ Edo. de Mexico                           |     2
+ Mexico D. F.                             |     2
+ Mexicalli                                |     2
+ Distrio Federal                          |     2
+ Tlalpan-México D,F                       |     2
+ Huixquilucan Edo. de Mexico              |     2
+ Veracruz Mexico                          |     2
+ CDMX 06700                               |     2
+ Df                                       |     2
+ MÉX                                      |     2
+ México D. F.                             |     2
+ CD Mexico                                |     2
+ México Df                                |     1
+ Aguascalientes. Mexico                   |     1
+ Baja California/Mexico                   |     1
+ Cd. de Mexico                            |     1
+ Ciudad de Mexic                          |     1
+ Col. Altavista,Tampico Tamaulipas,Mexico |     1
+ Col. Ex Hacienda Coapa Mexico D.F.       |     1
+ Cuidad de Mexico                         |     1
+ D.F. Mexico                              |     1
+ D.F:                                     |     1
+ D.f,                                     |     1
+ DF 04030                                 |     1
+ DF 06726                                 |     1
+ DF.                                      |     1
+ DF7060                                   |     1
+ DFE                                      |     1
+ DisMexicotrito Federal                   |     1
+ District Federal                         |     1
+ Distrito Federal C.p.                    |     1
+ Distrito Federeal                        |     1
+ Durango / Mexico                         |     1
+ EDO. de Mexico                           |     1
+ Edo Mex                                  |     1
+ Edo Mexico                               |     1
+ Edo. de Méx                              |     1
+ Edo. de México CP 54055                  |     1
+ Estado Do Mexico                         |     1
+ Estado de Mexico C.P.                    |     1
+ Guanajuato Mexico                        |     1
+ Huixquilucan Edo.Mex.                    |     1
+ Jalisco/Mexico                           |     1
+ Mexcio                                   |     1
+ Mexic                                    |     1
+ Mexicali Baja California Norte           |     1
+ Mexico City (d.f.)                       |     1
+ Mexico City (d.f:)                       |     1
+ Mexico City Distrito Federal             |     1
+ Mexico Ciy                               |     1
+ Mexico D.F. CP                           |     1
+ Mexico DF Distrio Federal                |     1
+ Mexico de Mexico                         |     1
+ México D.F,                              |     1
+ 14269 México                             |     1
+ Naucalpan Edo. de Mexico                 |     1
+ Nuevo Leon / Mexico                      |     1
+ Puerto México                            |     1
+ San Luis Potosí / Mexico                 |     1
+ Sinaloa/Mexico                           |     1
+ Tabasco Mexico                           |     1
+ Tlalpan DF                               |     1
+ Tuluea Estand de Mexico                  |     1
+(107 rows)
+
+ digitos | sedes |                                                                                                                                                                             ejemplos                                                                                                                                                                             
+---------+-------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+       3 |     6 | 010, 165, 298, 400, 964
+       4 |   276 | 0000, 0870, 1090, 1120, 1203, 1299, 1400, 2990, 3100, 3103, 3240, 3300, 3310, 3330, 3400, 3402, 3600, 3700, 3720, 3810, 4030, 4032, 4100, 4360, 4428, 4430, 4460, 4470, 4515, 4530, 4700, 4739, 4800, 4860, 4900, 4980, 5300, 6080, 6090, 6100, 6170, 6400, 6600, 6700, 6720, 6726, 6750, 6760, 6800, 6900, 7000, 7020, 7300, 7600, 7760, 7810, 8000, 9288, 9700
+       5 | 15605 | 
+       6 |    25 | 004030, 010710, 014080, 021100, 042090, 044100, 045040, 045100, 064460, 140180, 202301, 290838, 340000, 442003, 452000, 627790, 644460, 662284, 800200, 917000, 999085
+(4 rows)
+

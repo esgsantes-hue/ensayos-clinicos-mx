@@ -1,0 +1,32 @@
+ estudios | url_reconstruible 
+----------+-------------------
+     5884 |              5884
+(1 row)
+
+ study_results | tiene_fecha_resultados | estudios 
+---------------+------------------------+----------
+ NO            | f                      |     3546
+ YES           | t                      |     2338
+(2 rows)
+
+ pares_que_violan 
+------------------
+                0
+(1 row)
+
+ filas | hechos_distintos | copias_redundantes 
+-------+------------------+--------------------
+  5884 |              992 |               4892
+(1 row)
+
+   nivel   | num_roles | estudios 
+-----------+-----------+----------
+ DOUBLE    |         0 |      140
+ DOUBLE    |         2 |     1138
+ NONE      |         0 |     1915
+ QUADRUPLE |         4 |     1129
+ SINGLE    |         0 |        2
+ SINGLE    |         1 |      346
+ TRIPLE    |         3 |      538
+(7 rows)
+

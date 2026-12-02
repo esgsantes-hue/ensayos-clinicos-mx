@@ -1,0 +1,6 @@
+psql:sql/03_limpieza/02_estudio_limpio.sql:20: NOTICE:  table "estudio_limpio" does not exist, skipping
+ estudios | sin_participantes | sin_fecha_inicio | sin_enmascaramiento | resumen_con_mojibake 
+----------+-------------------+------------------+---------------------+----------------------
+     5884 |                31 |               23 |                 676 |                    0
+(1 row)
+

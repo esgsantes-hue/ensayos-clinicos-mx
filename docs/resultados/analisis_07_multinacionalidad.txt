@@ -1,0 +1,32 @@
+    sector    | estudios | pct_multinacionales | mediana_paises | mediana_sedes | mediana_sedes_mexico | mediana_pct_sedes_mexico 
+--------------+----------+---------------------+----------------+---------------+----------------------+--------------------------
+ Industria    |     3857 |                89.8 |             15 |            89 |                    3 |                      4.2
+ No industria |     2027 |                13.1 |              1 |             1 |                    1 |                      100
+(2 rows)
+
+    sector    |               rol_mexico               | estudios | pct_sector 
+--------------+----------------------------------------+----------+------------
+ Industria    | 1. Solo México                         |      392 |       10.2
+ Industria    | 2. México mayoritario (>=50% de sedes) |       36 |        0.9
+ Industria    | 3. Participación media (10-49%)        |      486 |       12.6
+ Industria    | 4. Participación menor (<10% de sedes) |     2943 |       76.3
+ No industria | 1. Solo México                         |     1762 |       86.9
+ No industria | 2. México mayoritario (>=50% de sedes) |       44 |        2.2
+ No industria | 3. Participación media (10-49%)        |       87 |        4.3
+ No industria | 4. Participación menor (<10% de sedes) |      134 |        6.6
+(8 rows)
+
+      pais      | estudios_compartidos | pct_estudios 
+----------------+----------------------+--------------
+ United States  |                 3070 |         52.2
+ Spain          |                 2284 |         38.8
+ Germany        |                 2191 |         37.2
+ Canada         |                 2112 |         35.9
+ Poland         |                 2101 |         35.7
+ Argentina      |                 2088 |         35.5
+ Italy          |                 1986 |         33.8
+ Brazil         |                 1904 |         32.4
+ France         |                 1882 |         32.0
+ United Kingdom |                 1868 |         31.7
+(10 rows)
+

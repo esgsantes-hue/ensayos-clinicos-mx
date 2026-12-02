@@ -1,0 +1,26 @@
+ enteros_validos | no_numericos | nulos 
+-----------------+--------------+-------
+            5854 |            0 |    30
+(1 row)
+
+   study_type   |  n   | minimo | maximo | promedio | p25 | mediana | p75  | desviacion 
+----------------+------+--------+--------+----------+-----+---------+------+------------
+ INTERVENTIONAL | 5216 |      0 |  63227 |    937.5 |  70 |     263 |  709 |     2950.6
+ OBSERVATIONAL  |  638 |      0 | 999999 |   4549.2 |  70 |   249.5 | 1256 |    41091.5
+                | 5854 |      0 | 999999 |   1331.1 |  70 |     261 |  738 |    13884.9
+(3 rows)
+
+           medida           | minimo | maximo | promedio | mediana | total  
+----------------------------+--------+--------+----------+---------+--------
+ colaboradores por estudio  |      0 |     21 |     0.39 |       0 |   2319
+ condiciones por estudio    |      1 |     46 |     1.59 |       1 |   9376
+ intervenciones por estudio |      0 |     30 |     2.33 |       2 |  13697
+ países por estudio         |      1 |    109 |    11.52 |       8 |  67758
+ sedes por estudio          |      1 |   1745 |    91.39 |      36 | 537735
+(5 rows)
+
+ minimo | maximo | promedio | mediana 
+--------+--------+----------+---------
+      0 |    598 |     40.5 |      30
+(1 row)
+

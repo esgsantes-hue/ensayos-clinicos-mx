@@ -1,0 +1,4 @@
+# Para scripts/generar_figuras.py y scripts/generar_er.py
+psycopg[binary]>=3.2
+pandas>=2.2
+matplotlib>=3.8

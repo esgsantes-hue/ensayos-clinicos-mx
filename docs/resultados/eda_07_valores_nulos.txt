@@ -1,0 +1,49 @@
+ posicion |          columna           | nulos | pct_nulos 
+----------+----------------------------+-------+-----------
+       12 | other_outcome_measures     |  5433 |     92.34
+       30 | study_documents            |  4575 |     77.75
+       14 | collaborators              |  4498 |     76.44
+        4 | acronym                    |  3624 |     61.59
+       27 | results_first_posted       |  3546 |     60.27
+       11 | secondary_outcome_measures |   789 |     13.41
+       17 | phases                     |   655 |     11.13
+        9 | interventions              |   271 |      4.61
+       24 | primary_completion_date    |   131 |      2.23
+       25 | completion_date            |   102 |      1.73
+       10 | primary_outcome_measures   |    56 |      0.95
+       18 | enrollment                 |    30 |      0.51
+       23 | start_date                 |    23 |      0.39
+       21 | study_design               |    16 |      0.27
+        1 | nct_number                 |     0 |      0.00
+        2 | study_title                |     0 |      0.00
+        3 | study_url                  |     0 |      0.00
+        5 | study_status               |     0 |      0.00
+        6 | brief_summary              |     0 |      0.00
+        7 | study_results              |     0 |      0.00
+        8 | conditions                 |     0 |      0.00
+       13 | sponsor                    |     0 |      0.00
+       15 | sex                        |     0 |      0.00
+       16 | age                        |     0 |      0.00
+       19 | funder_type                |     0 |      0.00
+       20 | study_type                 |     0 |      0.00
+       22 | other_ids                  |     0 |      0.00
+       26 | first_posted               |     0 |      0.00
+       28 | last_update_posted         |     0 |      0.00
+       29 | locations                  |     0 |      0.00
+(30 rows)
+
+   study_type    | estudios | sin_fase | sin_intervenciones | sin_diseno | sin_participantes | sin_resultados 
+-----------------+----------+----------+--------------------+------------+-------------------+----------------
+ INTERVENTIONAL  |     5231 |        2 |                  0 |          0 |                15 |           2934
+ OBSERVATIONAL   |      638 |      638 |                271 |          1 |                 0 |            597
+ EXPANDED_ACCESS |       15 |       15 |                  0 |         15 |                15 |             15
+(3 rows)
+
+                         caso                         | registros 
+------------------------------------------------------+-----------
+ phases = NA (no aplica)                              |       983
+ enrollment = 0                                       |        85
+ sede sin institución (solo ciudad y país)            |     14978
+ sede con texto genérico (Many/Multiple Locations...) |     10639
+(4 rows)
+

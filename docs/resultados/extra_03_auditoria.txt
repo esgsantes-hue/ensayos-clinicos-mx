@@ -1,0 +1,32 @@
+psql:sql/05_extras/03_auditoria.sql:12: NOTICE:  table "bitacora" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.ciudad" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.clase_organizacion" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.condicion" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.documento" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.entidad_federativa" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.estatus_estudio" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.estudio" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.estudio_colaborador" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.estudio_condicion" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.estudio_fase" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.estudio_grupo_edad" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.estudio_intervencion" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.estudio_rol_enmascarado" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.estudio_sede" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.fase" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.grupo_edad" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.identificador_secundario" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.intervencion" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.medida_resultado" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.organizacion" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.pais" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.sede" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.sede_mexico" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.tipo_estudio" does not exist, skipping
+psql:sql/05_extras/03_auditoria.sql:55: NOTICE:  trigger "trg_auditoria_after" for relation "ensayos.tipo_intervencion" does not exist, skipping
+  tabla  | operacion |    antes    | despues 
+---------+-----------+-------------+---------
+ estudio | UPDATE    | TRANEXAMICO | PRUEBA
+(1 row)
+
+psql:sql/05_extras/03_auditoria.sql:87: NOTICE:  DELETE rechazado como se esperaba: La bitácora es inmutable: DELETE no permitido

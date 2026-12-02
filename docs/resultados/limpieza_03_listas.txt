@@ -1,0 +1,27 @@
+psql:sql/03_limpieza/03_listas_limpias.sql:18: NOTICE:  table "org_variante" does not exist, skipping
+psql:sql/03_limpieza/03_listas_limpias.sql:41: NOTICE:  table "organizacion_limpia" does not exist, skipping
+ organizaciones_con_clase_ambigua 
+----------------------------------
+                                0
+(1 row)
+
+psql:sql/03_limpieza/03_listas_limpias.sql:72: NOTICE:  table "condicion_variante" does not exist, skipping
+psql:sql/03_limpieza/03_listas_limpias.sql:89: NOTICE:  table "l_condicion" does not exist, skipping
+psql:sql/03_limpieza/03_listas_limpias.sql:100: NOTICE:  table "intervencion_variante" does not exist, skipping
+psql:sql/03_limpieza/03_listas_limpias.sql:119: NOTICE:  table "l_intervencion" does not exist, skipping
+psql:sql/03_limpieza/03_listas_limpias.sql:131: NOTICE:  table "l_colaborador" does not exist, skipping
+psql:sql/03_limpieza/03_listas_limpias.sql:141: NOTICE:  table "l_fase" does not exist, skipping
+psql:sql/03_limpieza/03_listas_limpias.sql:146: NOTICE:  table "l_grupo_edad" does not exist, skipping
+psql:sql/03_limpieza/03_listas_limpias.sql:151: NOTICE:  table "l_rol_enmascarado" does not exist, skipping
+psql:sql/03_limpieza/03_listas_limpias.sql:160: NOTICE:  table "l_otro_id" does not exist, skipping
+psql:sql/03_limpieza/03_listas_limpias.sql:171: NOTICE:  table "l_medida" does not exist, skipping
+psql:sql/03_limpieza/03_listas_limpias.sql:183: NOTICE:  table "l_documento" does not exist, skipping
+         lista         | elementos_crudos | filas_limpias | grafias | canonicas 
+-----------------------+------------------+---------------+---------+-----------
+ condiciones           |             9376 |          9351 |    4051 |      3730
+ intervenciones        |            13697 |         13043 |    7507 |      6965
+ organizaciones        |             8203 |          8203 |    1829 |      1819
+ otros identificadores |            10275 |         10188 |         |          
+ medidas de resultado  |            64111 |         64111 |         |          
+(5 rows)
+

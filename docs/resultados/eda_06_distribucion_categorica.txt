@@ -1,0 +1,114 @@
+           atributo           |        categoria         | registros |  pct  
+------------------------------+--------------------------+-----------+-------
+ age (elemento)               | ADULT                    |      5367 | 48.20
+ age (elemento)               | OLDER_ADULT              |      4609 | 41.39
+ age (elemento)               | CHILD                    |      1160 | 10.42
+ design: Allocation           | RANDOMIZED               |      4258 | 72.37
+ design: Allocation           | (nulo)                   |       683 | 11.61
+ design: Allocation           | NA                       |       587 |  9.98
+ design: Allocation           | NON_RANDOMIZED           |       356 |  6.05
+ design: Intervention Model   | PARALLEL                 |      4131 | 70.21
+ design: Intervention Model   | SINGLE_GROUP             |       768 | 13.05
+ design: Intervention Model   | (nulo)                   |       686 | 11.66
+ design: Intervention Model   | CROSSOVER                |       181 |  3.08
+ design: Intervention Model   | SEQUENTIAL               |        70 |  1.19
+ design: Intervention Model   | FACTORIAL                |        48 |  0.82
+ design: Masking              | NONE                     |      1915 | 32.55
+ design: Masking              | DOUBLE                   |      1278 | 21.72
+ design: Masking              | QUADRUPLE                |      1129 | 19.19
+ design: Masking              | (nulo)                   |       676 | 11.49
+ design: Masking              | TRIPLE                   |       538 |  9.14
+ design: Masking              | SINGLE                   |       348 |  5.91
+ design: Primary Purpose      | TREATMENT                |      4344 | 73.83
+ design: Primary Purpose      | (nulo)                   |       684 | 11.62
+ design: Primary Purpose      | PREVENTION               |       483 |  8.21
+ design: Primary Purpose      | SUPPORTIVE_CARE          |       109 |  1.85
+ design: Primary Purpose      | OTHER                    |        98 |  1.67
+ design: Primary Purpose      | BASIC_SCIENCE            |        60 |  1.02
+ design: Primary Purpose      | DIAGNOSTIC               |        46 |  0.78
+ design: Primary Purpose      | HEALTH_SERVICES_RESEARCH |        35 |  0.59
+ design: Primary Purpose      | SCREENING                |        21 |  0.36
+ design: Primary Purpose      | DEVICE_FEASIBILITY       |         4 |  0.07
+ funder_type                  | INDUSTRY                 |      3857 | 65.55
+ funder_type                  | OTHER                    |      1490 | 25.32
+ funder_type                  | OTHER_GOV                |       464 |  7.89
+ funder_type                  | NETWORK                  |        43 |  0.73
+ funder_type                  | NIH                      |        28 |  0.48
+ funder_type                  | INDIV                    |         1 |  0.02
+ funder_type                  | FED                      |         1 |  0.02
+ intervention type (elemento) | DRUG                     |     10035 | 73.26
+ intervention type (elemento) | OTHER                    |       991 |  7.24
+ intervention type (elemento) | BIOLOGICAL               |       935 |  6.83
+ intervention type (elemento) | PROCEDURE                |       414 |  3.02
+ intervention type (elemento) | DEVICE                   |       392 |  2.86
+ intervention type (elemento) | DIETARY_SUPPLEMENT       |       377 |  2.75
+ intervention type (elemento) | BEHAVIORAL               |       297 |  2.17
+ intervention type (elemento) | DIAGNOSTIC_TEST          |       118 |  0.86
+ intervention type (elemento) | COMBINATION_PRODUCT      |        78 |  0.57
+ intervention type (elemento) | RADIATION                |        49 |  0.36
+ intervention type (elemento) | GENETIC                  |        11 |  0.08
+ phases (elemento)            | PHASE3                   |      2732 | 49.92
+ phases (elemento)            | PHASE2                   |      1080 | 19.73
+ phases (elemento)            | NA                       |       983 | 17.96
+ phases (elemento)            | PHASE4                   |       418 |  7.64
+ phases (elemento)            | PHASE1                   |       242 |  4.42
+ phases (elemento)            | EARLY_PHASE1             |        18 |  0.33
+ sex                          | ALL                      |      5277 | 89.68
+ sex                          | FEMALE                   |       430 |  7.31
+ sex                          | MALE                     |       177 |  3.01
+ study_results                | NO                       |      3546 | 60.27
+ study_results                | YES                      |      2338 | 39.73
+ study_status                 | COMPLETED                |      3621 | 61.54
+ study_status                 | UNKNOWN                  |       551 |  9.36
+ study_status                 | TERMINATED               |       520 |  8.84
+ study_status                 | RECRUITING               |       486 |  8.26
+ study_status                 | ACTIVE_NOT_RECRUITING    |       463 |  7.87
+ study_status                 | WITHDRAWN                |        86 |  1.46
+ study_status                 | NOT_YET_RECRUITING       |        66 |  1.12
+ study_status                 | ENROLLING_BY_INVITATION  |        55 |  0.93
+ study_status                 | SUSPENDED                |        21 |  0.36
+ study_status                 | APPROVED_FOR_MARKETING   |         8 |  0.14
+ study_status                 | NO_LONGER_AVAILABLE      |         6 |  0.10
+ study_status                 | AVAILABLE                |         1 |  0.02
+ study_type                   | INTERVENTIONAL           |      5231 | 88.90
+ study_type                   | OBSERVATIONAL            |       638 | 10.84
+ study_type                   | EXPANDED_ACCESS          |        15 |  0.25
+(73 rows)
+
+      pais      | sedes  | estudios | pct_sedes 
+----------------+--------+----------+-----------
+ United States  | 138981 |     3069 |     25.85
+ Germany        |  23766 |     2191 |      4.42
+ Japan          |  21320 |     1159 |      3.96
+ Spain          |  19957 |     2284 |      3.71
+ Mexico         |  19932 |     5884 |      3.71
+ China          |  18331 |      979 |      3.41
+ Canada         |  16651 |     2112 |      3.10
+ Poland         |  16647 |     2101 |      3.10
+ France         |  16516 |     1882 |      3.07
+ Italy          |  16128 |     1986 |      3.00
+ Brazil         |  15340 |     1904 |      2.85
+ Argentina      |  14687 |     2088 |      2.73
+ Russia         |  14268 |     1547 |      2.65
+ United Kingdom |  14013 |     1868 |      2.61
+ South Korea    |  10349 |     1564 |      1.92
+ Australia      |  10330 |     1695 |      1.92
+ India          |   9677 |      974 |      1.80
+ Hungary        |   8203 |     1427 |      1.53
+ Czechia        |   7989 |     1409 |      1.49
+ Ukraine        |   7241 |      811 |      1.35
+(20 rows)
+
+    phases     | estudios 
+---------------+----------
+ PHASE3        |     2567
+ NA            |      983
+ PHASE2        |      836
+ (nulo)        |      655
+ PHASE4        |      418
+ PHASE2|PHASE3 |      165
+ PHASE1        |      163
+ PHASE1|PHASE2 |       79
+ EARLY_PHASE1  |       18
+(9 rows)
+

@@ -1,0 +1,82 @@
+                                               QUERY PLAN                                                
+---------------------------------------------------------------------------------------------------------
+ Nested Loop (actual time=0.159..1.728 rows=145.00 loops=1)
+   Buffers: shared hit=428 read=61 written=59
+   InitPlan 1
+     ->  Index Scan using condicion_nombre_key on condicion (actual time=0.038..0.039 rows=1.00 loops=1)
+           Index Cond: (nombre = 'COVID-19'::text)
+           Index Searches: 1
+           Buffers: shared hit=1 read=2 written=2
+   ->  Seq Scan on estudio_condicion ec (actual time=0.136..1.089 rows=145.00 loops=1)
+         Filter: (condicion_id = (InitPlan 1).col1)
+         Rows Removed by Filter: 9206
+         Buffers: shared hit=3 read=51 written=49
+   ->  Index Scan using estudio_pkey on estudio e (actual time=0.004..0.004 rows=1.00 loops=145)
+         Index Cond: (nct_id = ec.nct_id)
+         Index Searches: 145
+         Buffers: shared hit=425 read=10 written=10
+ Planning:
+   Buffers: shared hit=274 read=18 written=18
+ Planning Time: 1.068 ms
+ Execution Time: 1.796 ms
+(19 rows)
+
+                                                   QUERY PLAN                                                   
+----------------------------------------------------------------------------------------------------------------
+ Nested Loop (actual time=0.052..0.392 rows=145.00 loops=1)
+   Buffers: shared hit=487 read=2 written=2
+   InitPlan 1
+     ->  Index Scan using condicion_nombre_key on condicion (actual time=0.006..0.007 rows=1.00 loops=1)
+           Index Cond: (nombre = 'COVID-19'::text)
+           Index Searches: 1
+           Buffers: shared hit=3
+   ->  Bitmap Heap Scan on estudio_condicion ec (actual time=0.046..0.089 rows=145.00 loops=1)
+         Recheck Cond: (condicion_id = (InitPlan 1).col1)
+         Heap Blocks: exact=49
+         Buffers: shared hit=52 read=2 written=2
+         ->  Bitmap Index Scan on ix_estudio_condicion_condicion (actual time=0.036..0.036 rows=145.00 loops=1)
+               Index Cond: (condicion_id = (InitPlan 1).col1)
+               Index Searches: 1
+               Buffers: shared hit=3 read=2 written=2
+   ->  Index Scan using estudio_pkey on estudio e (actual time=0.002..0.002 rows=1.00 loops=145)
+         Index Cond: (nct_id = ec.nct_id)
+         Index Searches: 145
+         Buffers: shared hit=435
+ Planning:
+   Buffers: shared hit=22 read=1 written=1
+ Planning Time: 0.486 ms
+ Execution Time: 0.418 ms
+(23 rows)
+
+                                  QUERY PLAN                                  
+------------------------------------------------------------------------------
+ Aggregate (actual time=28.509..28.510 rows=1.00 loops=1)
+   Buffers: shared hit=1548 read=1355 written=579
+   ->  Seq Scan on estudio_sede (actual time=0.215..28.501 rows=7.00 loops=1)
+         Filter: (sede_id = 1000)
+         Rows Removed by Filter: 537023
+         Buffers: shared hit=1548 read=1355 written=579
+ Planning:
+   Buffers: shared hit=26 read=2 written=2
+ Planning Time: 0.120 ms
+ Execution Time: 28.524 ms
+(10 rows)
+
+                                             QUERY PLAN                                             
+----------------------------------------------------------------------------------------------------
+ Aggregate (actual time=0.064..0.064 rows=1.00 loops=1)
+   Buffers: shared hit=7 read=3
+   ->  Bitmap Heap Scan on estudio_sede (actual time=0.046..0.059 rows=7.00 loops=1)
+         Recheck Cond: (sede_id = 1000)
+         Heap Blocks: exact=7
+         Buffers: shared hit=7 read=3
+         ->  Bitmap Index Scan on ix_estudio_sede_sede (actual time=0.037..0.037 rows=7.00 loops=1)
+               Index Cond: (sede_id = 1000)
+               Index Searches: 1
+               Buffers: shared read=3
+ Planning:
+   Buffers: shared hit=4 read=1
+ Planning Time: 0.144 ms
+ Execution Time: 0.094 ms
+(14 rows)
+

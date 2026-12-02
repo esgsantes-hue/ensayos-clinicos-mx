@@ -1,0 +1,51 @@
+ filas_relacion_universal_1nf | filas_tras_cortes_de_fagin | filas_del_peor_estudio | peor_estudio 
+------------------------------+----------------------------+------------------------+--------------
+  1.04e+09                    |                     669709 |  4.06e+08              | NCT04518410
+(1 row)
+
+   nct_id    |   condicion    |             sede              |  fase  
+-------------+----------------+-------------------------------+--------
+ NCT04467840 | COVID-19       | ABC-201 Site 501, Mexico City | PHASE2
+ NCT04467840 | COVID-19       | ABC-201 Site 501, Mexico City | PHASE3
+ NCT04467840 | COVID-19       | ABC-201 Site 503, Sinaloa     | PHASE2
+ NCT04467840 | COVID-19       | ABC-201 Site 503, Sinaloa     | PHASE3
+ NCT04467840 | Lung Infection | ABC-201 Site 501, Mexico City | PHASE2
+ NCT04467840 | Lung Infection | ABC-201 Site 501, Mexico City | PHASE3
+ NCT04467840 | Lung Infection | ABC-201 Site 503, Sinaloa     | PHASE2
+ NCT04467840 | Lung Infection | ABC-201 Site 503, Sinaloa     | PHASE3
+(8 rows)
+
+ nct_id | condicion | sede | fase 
+--------+-----------+------+------
+(0 rows)
+
+ filas_reconstruidas | filas_inventadas 
+---------------------+------------------
+                   8 |                0
+(1 row)
+
+ filas_en_1nf | filas_proyeccion_condicion | filas_proyeccion_sede 
+--------------+----------------------------+-----------------------
+        28548 |                       9350 |                 19921
+(1 row)
+
+ filas_cruzadas_faltantes 
+--------------------------
+                        0
+(1 row)
+
+ filas_inventadas_si_se_separa_tipo_de_nombre 
+----------------------------------------------
+                                         2893
+(1 row)
+
+ filas_inventadas_si_se_separa_ciudad_de_institucion 
+-----------------------------------------------------
+                                               45671
+(1 row)
+
+ filas_cruzadas_faltantes_titulo 
+---------------------------------
+                               0
+(1 row)
+

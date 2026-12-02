@@ -1,0 +1,55 @@
+                   area                   | posicion |               condicion               | estudios | pct_area 
+------------------------------------------+----------+---------------------------------------+----------+----------
+ Metabolismo, endocrino y nutrición       |        1 | Diabetes Mellitus, Type 2             |      315 |     23.5
+ Metabolismo, endocrino y nutrición       |        2 | Obesity                               |      138 |     10.3
+ Metabolismo, endocrino y nutrición       |        3 | Type 2 Diabetes                       |       96 |      7.2
+ Inmunología, reumatología y dermatología |        1 | Rheumatoid Arthritis                  |      186 |     22.4
+ Inmunología, reumatología y dermatología |        2 | Systemic Lupus Erythematosus          |       89 |     10.7
+ Inmunología, reumatología y dermatología |        3 | Ulcerative Colitis                    |       47 |      5.7
+ Oncología                                |        1 | Breast Cancer                         |      105 |      7.0
+ Oncología                                |        2 | Non-Small Cell Lung Cancer            |       73 |      4.9
+ Oncología                                |        3 | Carcinoma, Non-Small-Cell Lung        |       41 |      2.7
+ Respiratorias                            |        1 | Asthma                                |      106 |     28.0
+ Respiratorias                            |        2 | Chronic Obstructive Pulmonary Disease |       54 |     14.3
+ Respiratorias                            |        3 | Idiopathic Pulmonary Fibrosis         |       22 |      5.8
+ COVID-19                                 |        1 | COVID-19                              |      145 |     59.9
+ COVID-19                                 |        2 | SARS-CoV-2                            |       14 |      5.8
+ COVID-19                                 |        3 | SARS-CoV-2 Infection                  |        9 |      3.7
+ Cardiovascular                           |        1 | Hypertension                          |       50 |      6.9
+ Cardiovascular                           |        2 | Pulmonary Arterial Hypertension       |       35 |      4.9
+ Cardiovascular                           |        3 | Heart Failure                         |       34 |      4.7
+ Infecciosas y vacunas                    |        1 | HIV Infections                        |       59 |      8.8
+ Infecciosas y vacunas                    |        2 | HIV                                   |       30 |      4.5
+ Infecciosas y vacunas                    |        3 | Influenza                             |       21 |      3.1
+ Neurología y salud mental                |        1 | Schizophrenia                         |       41 |      4.9
+ Neurología y salud mental                |        2 | Major Depressive Disorder             |       35 |      4.2
+ Neurología y salud mental                |        3 | Epilepsy                              |       29 |      3.5
+ Renal y urología                         |        1 | Chronic Kidney Disease                |       32 |     10.8
+ Renal y urología                         |        2 | Acute Kidney Injury                   |       15 |      5.1
+ Renal y urología                         |        3 | Erectile Dysfunction                  |       11 |      3.7
+ Oftalmología                             |        1 | Diabetic Retinopathy                  |       20 |      6.4
+ Oftalmología                             |        2 | Cataract                              |       18 |      5.8
+ Oftalmología                             |        3 | Dry Eye                               |       14 |      4.5
+ Voluntarios sanos y farmacocinética      |        1 | Healthy                               |       33 |     41.8
+ Voluntarios sanos y farmacocinética      |        2 | Healthy Volunteers                    |       10 |     12.7
+ Voluntarios sanos y farmacocinética      |        3 | Bioequivalence                        |        8 |     10.1
+ Hematología                              |        1 | Anemia                                |       23 |     18.3
+ Hematología                              |        2 | Hemophilia A                          |        9 |      7.1
+ Hematología                              |        3 | Haemophilia A                         |        7 |      5.6
+ Digestivo, hepático y bucal              |        1 | Liver Cirrhosis                       |       18 |      7.4
+ Digestivo, hepático y bucal              |        2 | Diarrhea                              |       12 |      5.0
+ Digestivo, hepático y bucal              |        3 | Hepatic Encephalopathy                |        8 |      3.3
+ Salud de la mujer y perinatal            |        1 | Postmenopausal Osteoporosis           |       14 |      8.2
+ Salud de la mujer y perinatal            |        2 | Contraception                         |       11 |      6.5
+ Salud de la mujer y perinatal            |        3 | Preeclampsia                          |       10 |      5.9
+ Cirugía, anestesia y cuidados críticos   |        1 | Critical Illness                      |       12 |     10.9
+ Cirugía, anestesia y cuidados críticos   |        2 | Anesthesia                            |        8 |      7.3
+ Cirugía, anestesia y cuidados críticos   |        3 | Surgery                               |        8 |      7.3
+ Músculo-esquelético                      |        1 | Osteoporosis                          |       13 |     12.9
+ Músculo-esquelético                      |        2 | Sarcopenia                            |        9 |      8.9
+ Músculo-esquelético                      |        3 | Fibromyalgia                          |        6 |      5.9
+ Enfermedades raras y genéticas           |        1 | Hunter Syndrome                       |        6 |     12.0
+ Enfermedades raras y genéticas           |        2 | Amyloidosis                           |        5 |     10.0
+ Enfermedades raras y genéticas           |        3 | Down Syndrome                         |        5 |     10.0
+(51 rows)
+

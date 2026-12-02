@@ -1,0 +1,79 @@
+ posicion |          columna           | filas | distintos | todos_unicos | pct_distintos 
+----------+----------------------------+-------+-----------+--------------+---------------
+        1 | nct_number                 |  5884 |      5884 | t            |        100.00
+        3 | study_url                  |  5884 |      5884 | t            |        100.00
+       22 | other_ids                  |  5884 |      5878 | f            |         99.90
+        2 | study_title                |  5884 |      5864 | f            |         99.66
+        6 | brief_summary              |  5884 |      5839 | f            |         99.24
+       10 | primary_outcome_measures   |  5884 |      5750 | f            |         97.72
+       29 | locations                  |  5884 |      5257 | f            |         89.34
+        9 | interventions              |  5884 |      5162 | f            |         87.73
+       11 | secondary_outcome_measures |  5884 |      5068 | f            |         86.13
+       26 | first_posted               |  5884 |      3342 | f            |         56.80
+        8 | conditions                 |  5884 |      3123 | f            |         53.08
+       23 | start_date                 |  5884 |      2687 | f            |         45.67
+       25 | completion_date            |  5884 |      2619 | f            |         44.51
+       24 | primary_completion_date    |  5884 |      2606 | f            |         44.29
+       28 | last_update_posted         |  5884 |      2591 | f            |         44.03
+        4 | acronym                    |  5884 |      2188 | f            |         37.19
+       18 | enrollment                 |  5884 |      1732 | f            |         29.44
+       27 | results_first_posted       |  5884 |      1682 | f            |         28.59
+       30 | study_documents            |  5884 |      1309 | f            |         22.25
+       13 | sponsor                    |  5884 |       992 | f            |         16.86
+       14 | collaborators              |  5884 |       740 | f            |         12.58
+       12 | other_outcome_measures     |  5884 |       445 | f            |          7.56
+       21 | study_design               |  5884 |       300 | f            |          5.10
+        5 | study_status               |  5884 |        12 | f            |          0.20
+       17 | phases                     |  5884 |         8 | f            |          0.14
+       19 | funder_type                |  5884 |         7 | f            |          0.12
+       16 | age                        |  5884 |         6 | f            |          0.10
+       15 | sex                        |  5884 |         3 | f            |          0.05
+       20 | study_type                 |  5884 |         3 | f            |          0.05
+        7 | study_results              |  5884 |         2 | f            |          0.03
+(30 rows)
+
+ nct_number | veces 
+------------+-------
+(0 rows)
+
+ url_derivable_del_nct | total 
+-----------------------+-------
+                  5884 |  5884
+(1 row)
+
+   columna   |                                                                                                                                        valor                                                                                                                                        | estudios |                 ncts                  
+-------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------+---------------------------------------
+ other_ids   | 1                                                                                                                                                                                                                                                                                   |        3 | NCT04247087, NCT04430777, NCT04947111
+ other_ids   | 00001                                                                                                                                                                                                                                                                               |        2 | NCT04795583, NCT06492681
+ other_ids   | 01                                                                                                                                                                                                                                                                                  |        2 | NCT03976466, NCT04443270
+ other_ids   | 4                                                                                                                                                                                                                                                                                   |        2 | NCT02590094, NCT06260280
+ other_ids   | NR-09-2020                                                                                                                                                                                                                                                                          |        2 | NCT04434157, NCT05052346
+ study_title | A Multi-center, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of Certolizumab Pegol in Combination With Methotrexate in the Treatment of Disease Modifying Antirheumatic Drugs (DMARD)-naïve Adults With Early Active Rheumatoid Arthritis |        2 | NCT01519791, NCT01521923
+ study_title | A Phase 3 Study to Assess the Efficacy, Safety, and Tolerability of Itepekimab (Anti-IL-33 mAb) in Participants With Inadequately-controlled Chronic Rhinosinusitis With Nasal Polyps                                                                                               |        2 | NCT06834347, NCT06834360
+ study_title | A Study Of DVS SR In Treatment Of Children And Adolescent Outpatients With MDD                                                                                                                                                                                                      |        2 | NCT01371734, NCT01372150
+ study_title | A Study in Participants With Type 2 Diabetes Mellitus                                                                                                                                                                                                                               |        2 | NCT01064687, NCT01468987
+ study_title | A Study of Ocrelizumab in Comparison With Interferon Beta-1a (Rebif) in Participants With Relapsing Multiple Sclerosis                                                                                                                                                              |        2 | NCT01247324, NCT01412333
+ study_title | A Study to Evaluate the Efficacy and Safety of Dapirolizumab Pegol in Study Participants With Moderately to Severely Active Systemic Lupus Erythematosus                                                                                                                            |        2 | NCT04294667, NCT06617325
+ study_title | Ceftazidime-Avibactam Compared With Doripenem Followed by Oral Therapy for Hospitalized Adults With Complicated UTIs (Urinary Tract Infections)                                                                                                                                     |        2 | NCT01595438, NCT01599806
+ study_title | Clinical Trial of SB-509 in Subjects With Diabetic Neuropathy                                                                                                                                                                                                                       |        2 | NCT00406458, NCT00476931
+ study_title | Collagen-PVP vs Hylan G-F 20 in the Treatment of Knee Osteoarthritis                                                                                                                                                                                                                |        2 | NCT04019782, NCT07692009
+ study_title | Comparative Study of Ceftaroline vs. Vancomycin Plus Aztreonam in Adult Subjects With Complicated Skin Infections                                                                                                                                                                   |        2 | NCT00423657, NCT00424190
+ study_title | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis                                                                                                                                                                                                                     |        2 | NCT00430677, NCT01714817
+ study_title | Efficacy and Safety of Fexofenadine in Mild to Moderate Persistent Asthma                                                                                                                                                                                                           |        2 | NCT00044811, NCT00044824
+ study_title | Efficacy and Safety of Tozorakimab in Symptomatic Chronic Obstructive Pulmonary Disease With a History of Exacerbations                                                                                                                                                             |        2 | NCT05166889, NCT06040086
+ study_title | Intramuscular Depot Formulation of Aripiprazole as Maintenance Treatment in Patients With Schizophrenia                                                                                                                                                                             |        2 | NCT00705783, NCT00731549
+ study_title | Pediatric Epilepsy Study                                                                                                                                                                                                                                                            |        2 | NCT00050934, NCT00050947
+ study_title | Safety and Efficacy Study of A Novel Ointment to Treat Plaque Type Psoriasis                                                                                                                                                                                                        |        2 | NCT00755196, NCT00759161
+ study_title | Safety and Efficacy Study of Subjects With Onychomycosis of the Great Toenail                                                                                                                                                                                                       |        2 | NCT00679523, NCT01278394
+ study_title | Study of EVP-6124 (Alpha-7 nAChR) as an Adjunctive Pro-Cognitive Treatment in Schizophrenia Subjects on Chronic Stable Atypical Antipsychotic Therapy                                                                                                                               |        2 | NCT01714661, NCT01716975
+ study_title | Study of the Safety and Effectiveness of Two Doses of Investigational Study Drug EVP-6124 in Subjects With Alzheimer's Disease                                                                                                                                                      |        2 | NCT01969123, NCT01969136
+ study_title | Study to Assess the Efficacy, Safety, and Tolerability of SAR440340/REGN3500/Itepekimab in Chronic Obstructive Pulmonary Disease (COPD)                                                                                                                                             |        2 | NCT04701983, NCT04751487
+(25 rows)
+
+    columna    | filas_repetidas 
+---------------+-----------------
+ study_title   |              20
+ other_ids     |               6
+ brief_summary |              45
+(3 rows)
+

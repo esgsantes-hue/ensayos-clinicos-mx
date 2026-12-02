@@ -1,0 +1,46 @@
+psql:sql/04_normalizacion/01_dependencias_funcionales.sql:27: NOTICE:  function staging.verificar_df(regclass,text[],text[]) does not exist, skipping
+              id              |                                                                                                                                       dependencia                                                                                                                                        | valores_x | valores_x_que_violan | pares_que_violan 
+------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------+----------------------+------------------
+ σ1  (clave del estudio)      | nct_id → titulo acronimo estatus tipo_estudio patrocinador sexo participantes asignacion modelo_intervencion enmascaramiento proposito_principal modelo_observacional perspectiva_temporal fecha_inicio fecha_fin_primaria fecha_fin fecha_registro fecha_resultados fecha_actualizacion |      5884 |                    0 |                0
+ σ2  (clase del patrocinador) | patrocinador → clase_patrocinador                                                                                                                                                                                                                                                        |       990 |                    0 |                0
+ σ3  (sede en México)         | descripcion → institucion ciudad clave_entidad cp                                                                                                                                                                                                                                        |     11468 |                    0 |                0
+ σ4  (entidad federativa)     | clave → nombre abreviatura poblacion_2020                                                                                                                                                                                                                                                |        32 |                    0 |                0
+ σ5  (nombre de entidad)      | nombre → clave                                                                                                                                                                                                                                                                           |        32 |                    0 |                0
+ σ6  (medida de resultado)    | nct_id tipo orden → descripcion                                                                                                                                                                                                                                                          |     64111 |                    0 |                0
+ σ7  (documento)              | url → nct_id tipo etiqueta                                                                                                                                                                                                                                                               |      2422 |                    0 |                0
+(7 rows)
+
+                           id                           |           dependencia           | valores_x | valores_x_que_violan | pares_que_violan 
+--------------------------------------------------------+---------------------------------+-----------+----------------------+------------------
+ ρ1  el título no identifica al estudio                 | titulo → nct_id                 |      5864 |                   20 |               20
+ ρ2  el acrónimo no identifica al estudio               | acronimo → nct_id               |      2188 |                   57 |               97
+ ρ3  (estudio, nombre) no determina el tipo             | nct_id nombre → tipo            |     13038 |                    5 |                5
+ ρ4  la ciudad no determina la entidad                  | ciudad → clave_entidad          |       167 |                    1 |                1
+ ρ5  el CP no determina la ciudad                       | cp → ciudad                     |       989 |                  167 |              317
+ ρ6  el CP no determina la entidad (errores de captura) | cp → clave_entidad              |       989 |                   56 |               76
+ ρ7  la institución no determina la ciudad              | institucion → ciudad            |      6224 |                  291 |             6444
+ ρ8  el nombre del estado no determina el país          | estado → pais                   |         2 |                    2 |                4
+ ρ9  el texto de una medida no fija su posición         | nct_id tipo descripcion → orden |     64110 |                    1 |                1
+(9 rows)
+
+   nct_id    |                         nombre                         |       tipo_1        | tipo_2 
+-------------+--------------------------------------------------------+---------------------+--------
+ NCT00879970 | Placebo                                                | DIETARY_SUPPLEMENT  | DRUG
+ NCT00902512 | Blood samples for the analysis of sildenafil in plasma | DRUG                | OTHER
+ NCT01318941 | Ranibizumab                                            | DRUG                | OTHER
+ NCT01556685 | Blood Sample                                           | GENETIC             | OTHER
+ NCT07691970 | Anifrolumab                                            | COMBINATION_PRODUCT | DRUG
+(5 rows)
+
+  ciudad   |      entidades       | sedes 
+-----------+----------------------+-------
+ Guadalupe | Jalisco / Nuevo León |     4
+(1 row)
+
+   pais    | sedes 
+-----------+-------
+ Mexico    |    48
+ Brazil    |     8
+ Venezuela |     1
+(3 rows)
+

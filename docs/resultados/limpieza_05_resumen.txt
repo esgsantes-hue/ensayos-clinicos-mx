@@ -1,0 +1,65 @@
+          tabla           | filas  
+--------------------------+--------
+ ctg_crudo (CSV original) |   5884
+ estudio_limpio           |   5884
+ l_condicion              |   9351
+ l_intervencion           |  13043
+ l_colaborador            |   2319
+ l_fase                   |   5473
+ l_grupo_edad             |  11136
+ l_rol_enmascarado        |   8752
+ l_otro_id                |  10188
+ l_medida                 |  64111
+ l_documento              |   2422
+ l_sede                   | 537030
+ sede_mx_parseada         |  11468
+(13 rows)
+
+    atributo    | grafias | canonicas | unificadas 
+----------------+---------+-----------+------------
+ condiciones    |    4051 |      3730 |        321
+ intervenciones |    7507 |      6965 |        542
+ organizaciones |    1829 |      1819 |         10
+(3 rows)
+
+ fragmentos_unidos_por_pipe_interno | sedes_sin_pais | sedes_reasignadas_a_eeuu 
+------------------------------------+----------------+--------------------------
+                                485 |             19 |                        3
+(1 row)
+
+  metodo_entidad  | sedes_distintas |  pct  | con_ciudad | con_cp 
+------------------+-----------------+-------+------------+--------
+ texto            |           10978 | 95.73 |      10786 |   8964
+ codigo_postal    |             296 |  2.58 |        246 |    296
+ sin_dato         |             158 |  1.38 |          0 |      0
+ codigo_postal_zm |              36 |  0.31 |         27 |     36
+(4 rows)
+
+            resolucion            | sedes 
+----------------------------------+-------
+ otro conflicto: se usa el texto  |   128
+ CDMX <-> Edo. Méx.: se usa el CP |    36
+(2 rows)
+
+ digitos_originales | sedes | con_cp_valido_tras_limpieza 
+--------------------+-------+-----------------------------
+                  3 |     6 |                           0
+                  4 |   212 |                         211
+                  5 |  9039 |                        9036
+                  6 |    24 |                          10
+(4 rows)
+
+     entidad      | grafias_distintas | apariciones 
+------------------+-------------------+-------------
+ Ciudad de México |               115 |        4526
+ Estado de México |                50 |         528
+ Jalisco          |                45 |        2719
+ Nuevo León       |                38 |        2235
+ San Luis Potosí  |                21 |         490
+ Veracruz         |                21 |         376
+ Guanajuato       |                20 |         497
+ Baja California  |                19 |         411
+ Morelos          |                18 |         394
+ Sinaloa          |                17 |         383
+(10 rows)
+

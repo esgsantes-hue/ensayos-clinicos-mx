@@ -1,0 +1,161 @@
+erDiagram
+    entidad_federativa ||--o{ ciudad : "clave_entidad"
+    estudio ||--o{ documento : "nct_id"
+    estatus_estudio ||--o{ estudio : "estatus_codigo"
+    organizacion ||--o{ estudio : "patrocinador_id"
+    tipo_estudio ||--o{ estudio : "tipo_estudio_codigo"
+    estudio ||--o{ estudio_colaborador : "nct_id"
+    organizacion ||--o{ estudio_colaborador : "organizacion_id"
+    condicion ||--o{ estudio_condicion : "condicion_id"
+    estudio ||--o{ estudio_condicion : "nct_id"
+    estudio ||--o{ estudio_fase : "nct_id"
+    fase ||--o{ estudio_fase : "fase_codigo"
+    estudio ||--o{ estudio_grupo_edad : "nct_id"
+    grupo_edad ||--o{ estudio_grupo_edad : "grupo_codigo"
+    estudio ||--o{ estudio_intervencion : "nct_id"
+    intervencion ||--o{ estudio_intervencion : "intervencion_id"
+    estudio ||--o{ estudio_rol_enmascarado : "nct_id"
+    estudio ||--o{ estudio_sede : "nct_id"
+    sede ||--o{ estudio_sede : "sede_id"
+    estudio ||--o{ identificador_secundario : "nct_id"
+    tipo_intervencion ||--o{ intervencion : "tipo_codigo"
+    estudio ||--o{ medida_resultado : "nct_id"
+    clase_organizacion |o--o{ organizacion : "clase_codigo"
+    pais ||--o{ sede : "pais_id"
+    ciudad ||--o{ sede_mexico : "ciudad_id"
+    sede ||--o| sede_mexico : "sede_id"
+    ciudad {
+        int ciudad_id PK
+        char_2 clave_entidad FK,UK
+        text nombre UK
+    }
+    clase_organizacion {
+        varchar_12 codigo PK
+        text descripcion UK
+    }
+    condicion {
+        int condicion_id PK
+        text nombre UK
+    }
+    documento {
+        text url PK
+        char_11 nct_id FK
+        text tipo
+        text etiqueta
+    }
+    entidad_federativa {
+        char_2 clave PK
+        text nombre UK
+        varchar_5 abreviatura UK
+        int poblacion_2020
+    }
+    estatus_estudio {
+        varchar_30 codigo PK
+        text descripcion UK
+        bool es_activo
+    }
+    estudio {
+        char_11 nct_id PK
+        text titulo
+        text acronimo
+        text resumen
+        varchar_30 estatus_codigo FK
+        varchar_20 tipo_estudio_codigo FK
+        int patrocinador_id FK
+        varchar_6 sexo
+        int participantes
+        varchar_15 asignacion
+        varchar_15 modelo_intervencion
+        varchar_10 enmascaramiento
+        varchar_25 proposito_principal
+        varchar_25 modelo_observacional
+        varchar_15 perspectiva_temporal
+        date fecha_inicio
+        date fecha_fin_primaria
+        date fecha_fin
+        date fecha_registro
+        date fecha_resultados
+        date fecha_actualizacion
+    }
+    estudio_colaborador {
+        char_11 nct_id FK,PK
+        int organizacion_id FK,PK
+    }
+    estudio_condicion {
+        char_11 nct_id FK,PK
+        int condicion_id FK,PK
+    }
+    estudio_fase {
+        char_11 nct_id FK,PK
+        varchar_15 fase_codigo FK,PK
+    }
+    estudio_grupo_edad {
+        char_11 nct_id FK,PK
+        varchar_12 grupo_codigo FK,PK
+    }
+    estudio_intervencion {
+        char_11 nct_id FK,PK
+        int intervencion_id FK,PK
+    }
+    estudio_rol_enmascarado {
+        char_11 nct_id FK,PK
+        varchar_20 rol PK
+    }
+    estudio_sede {
+        char_11 nct_id FK,PK
+        int sede_id FK,PK
+    }
+    fase {
+        varchar_15 codigo PK
+        text descripcion UK
+        smallint orden UK
+    }
+    grupo_edad {
+        varchar_12 codigo PK
+        text descripcion UK
+        smallint edad_minima
+        smallint edad_maxima
+    }
+    identificador_secundario {
+        char_11 nct_id FK,PK
+        text identificador PK
+    }
+    intervencion {
+        int intervencion_id PK
+        varchar_25 tipo_codigo FK,UK
+        text nombre UK
+    }
+    medida_resultado {
+        char_11 nct_id FK,PK
+        varchar_10 tipo PK
+        smallint orden PK
+        text descripcion
+    }
+    organizacion {
+        int organizacion_id PK
+        text nombre UK
+        varchar_12 clase_codigo FK
+    }
+    pais {
+        smallint pais_id PK
+        text nombre UK
+    }
+    sede {
+        int sede_id PK
+        smallint pais_id FK,UK
+        text descripcion UK
+    }
+    sede_mexico {
+        int sede_id FK,PK
+        int ciudad_id FK
+        text institucion
+        char_5 codigo_postal
+    }
+    tipo_estudio {
+        varchar_20 codigo PK
+        text descripcion UK
+    }
+    tipo_intervencion {
+        varchar_25 codigo PK
+        text descripcion UK
+    }

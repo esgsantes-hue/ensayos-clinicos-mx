@@ -1,0 +1,19 @@
+psql:sql/03_limpieza/04_sedes.sql:23: NOTICE:  table "l_sede" does not exist, skipping
+psql:sql/03_limpieza/04_sedes.sql:61: NOTICE:  table "tok_sede_mx" does not exist, skipping
+psql:sql/03_limpieza/04_sedes.sql:77: NOTICE:  table "dic_token_geo" does not exist, skipping
+psql:sql/03_limpieza/04_sedes.sql:119: NOTICE:  schema "pg_temp" does not exist, skipping
+psql:sql/03_limpieza/04_sedes.sql:128: NOTICE:  table "t_rel" does not exist, skipping
+psql:sql/03_limpieza/04_sedes.sql:135: NOTICE:  table "sede_mx_parseada" does not exist, skipping
+ sedes_estudio | sin_pais_reconocible | sedes_estudio_mexico 
+---------------+----------------------+----------------------
+        537030 |                   19 |                19921
+(1 row)
+
+  metodo_entidad  | sedes_distintas |  pct  
+------------------+-----------------+-------
+ texto            |           10978 | 95.73
+ codigo_postal    |             296 |  2.58
+ sin_dato         |             158 |  1.38
+ codigo_postal_zm |              36 |  0.31
+(4 rows)
+

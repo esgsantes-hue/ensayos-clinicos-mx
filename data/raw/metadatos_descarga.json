@@ -1,0 +1,15 @@
+{
+  "fuente": "ClinicalTrials.gov API v2 (https://clinicaltrials.gov/data-api/api)",
+  "consulta": {
+    "query.locn": "AREA[LocationCountry]Mexico",
+    "format": "csv"
+  },
+  "version_api": "2.0.5",
+  "corte_de_datos": "2026-12-01T10:00:04",
+  "descargado_utc": "2026-12-02T02:01:08+00:00",
+  "archivo": "ctg_estudios_mexico.csv",
+  "sha256": "d12e9705460be913c589762cedfc1d1f941663b1044910571d3e47e7e1a7e980",
+  "filas": 5884,
+  "paginas": 6,
+  "columnas": 30
+}

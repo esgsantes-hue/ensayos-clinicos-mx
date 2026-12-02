@@ -1,0 +1,5 @@
+ filas_cargadas | nct_distintos | columnas_originales 
+----------------+---------------+---------------------
+           5884 |          5884 |                  30
+(1 row)
+

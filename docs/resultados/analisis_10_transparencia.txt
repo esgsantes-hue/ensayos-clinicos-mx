@@ -1,0 +1,88 @@
+ anio |    sector    | estudios | pct_prospectivo | promedio_movil_3a 
+------+--------------+----------+-----------------+-------------------
+ 2005 | Industria    |      107 |            38.3 |              38.3
+ 2006 | Industria    |      167 |            62.9 |              50.6
+ 2007 | Industria    |      169 |            71.0 |              57.4
+ 2008 | Industria    |      187 |            72.2 |              68.7
+ 2009 | Industria    |      191 |            75.4 |              72.9
+ 2010 | Industria    |      149 |            85.9 |              77.8
+ 2011 | Industria    |      196 |            80.1 |              80.5
+ 2012 | Industria    |      169 |            85.2 |              83.7
+ 2013 | Industria    |      143 |            88.1 |              84.5
+ 2014 | Industria    |      164 |            90.2 |              87.8
+ 2015 | Industria    |      161 |            87.6 |              88.6
+ 2016 | Industria    |      147 |            93.2 |              90.3
+ 2017 | Industria    |      140 |            92.1 |              91.0
+ 2018 | Industria    |      183 |            86.3 |              90.5
+ 2019 | Industria    |      159 |            92.5 |              90.3
+ 2020 | Industria    |      172 |            95.3 |              91.4
+ 2021 | Industria    |      209 |            92.8 |              93.5
+ 2022 | Industria    |      194 |            88.7 |              92.3
+ 2023 | Industria    |      177 |            94.4 |              92.0
+ 2024 | Industria    |      175 |            86.3 |              89.8
+ 2025 | Industria    |      163 |            87.1 |              89.3
+ 2005 | No industria |       17 |             0.0 |               0.0
+ 2006 | No industria |       36 |            19.4 |               9.7
+ 2007 | No industria |       41 |            17.1 |              12.2
+ 2008 | No industria |       43 |            20.9 |              19.1
+ 2009 | No industria |       46 |            30.4 |              22.8
+ 2010 | No industria |       56 |            39.3 |              30.2
+ 2011 | No industria |       41 |            29.3 |              33.0
+ 2012 | No industria |       64 |            31.3 |              33.3
+ 2013 | No industria |       67 |            32.8 |              31.1
+ 2014 | No industria |       61 |            26.2 |              30.1
+ 2015 | No industria |       83 |            33.7 |              30.9
+ 2016 | No industria |       80 |            40.0 |              33.3
+ 2017 | No industria |      115 |            40.9 |              38.2
+ 2018 | No industria |      143 |            38.5 |              39.8
+ 2019 | No industria |      148 |            47.3 |              42.2
+ 2020 | No industria |      194 |            52.1 |              46.0
+ 2021 | No industria |      144 |            41.0 |              46.8
+ 2022 | No industria |      113 |            45.1 |              46.1
+ 2023 | No industria |      137 |            42.3 |              42.8
+ 2024 | No industria |      138 |            49.3 |              45.6
+ 2025 | No industria |      110 |            43.6 |              45.1
+(42 rows)
+
+    sector    | estudios_elegibles | con_resultados | pct_con_resultados | mediana_dias_a_resultados | pct_en_12_meses_de_los_que_publican 
+--------------+--------------------+----------------+--------------------+---------------------------+-------------------------------------
+ Industria    |               2477 |           2004 |               80.9 |                     477.5 |                                10.6
+ No industria |                369 |             75 |               20.3 |                       503 |                                26.7
+(2 rows)
+
+ posicion |                            patrocinador                             |    sector    | estudios | pct_con_resultados 
+----------+---------------------------------------------------------------------+--------------+----------+--------------------
+        1 | Actelion                                                            | Industria    |       16 |              100.0
+        1 | ViiV Healthcare                                                     | Industria    |       15 |              100.0
+        3 | Merck Sharp & Dohme LLC                                             | Industria    |       41 |               97.6
+        4 | AbbVie                                                              | Industria    |       30 |               96.7
+        5 | Gilead Sciences                                                     | Industria    |       22 |               95.5
+        6 | Janssen Research & Development, LLC                                 | Industria    |       59 |               94.9
+        7 | Laboratorios Sophia S.A de C.V.                                     | Industria    |       18 |               94.4
+        8 | Eli Lilly and Company                                               | Industria    |      169 |               94.1
+        9 | Pfizer                                                              | Industria    |      145 |               93.1
+       10 | Amgen                                                               | Industria    |       52 |               92.3
+       10 | Pfizer's Upjohn has merged with Mylan to form Viatris Inc.          | Industria    |       26 |               92.3
+       12 | Novartis Pharmaceuticals                                            | Industria    |      128 |               92.2
+       13 | Boehringer Ingelheim                                                | Industria    |       99 |               91.9
+       14 | UCB Pharma                                                          | Industria    |       21 |               90.5
+       15 | AstraZeneca                                                         | Industria    |      140 |               90.0
+       16 | GlaxoSmithKline                                                     | Industria    |      145 |               86.9
+       17 | Takeda                                                              | Industria    |       50 |               86.0
+       18 | Novo Nordisk A/S                                                    | Industria    |       47 |               85.1
+       19 | Biogen                                                              | Industria    |       19 |               84.2
+       20 | Bristol-Myers Squibb                                                | Industria    |      128 |               82.8
+       21 | Sanofi Pasteur, a Sanofi Company                                    | Industria    |       16 |               75.0
+       22 | Genentech, Inc.                                                     | Industria    |       19 |               73.7
+       23 | Hoffmann-La Roche                                                   | Industria    |      210 |               73.3
+       24 | Bayer                                                               | Industria    |       42 |               69.0
+       25 | University of Guadalajara                                           | No industria |       27 |               51.9
+       26 | Sanofi                                                              | Industria    |      162 |               48.8
+       27 | Coordinación de Investigación en Salud, Mexico                      | No industria |       24 |               16.7
+       28 | Instituto Nacional de Ciencias Medicas y Nutricion Salvador Zubiran | No industria |       20 |               10.0
+       29 | Hospital Universitario Dr. Jose E. Gonzalez                         | No industria |       18 |                5.6
+       30 | Instituto Mexicano del Seguro Social                                | No industria |       22 |                4.5
+       31 | Asociación para Evitar la Ceguera en México                         | No industria |       18 |                0.0
+       31 | Laboratorios Silanes S.A. de C.V.                                   | Industria    |       18 |                0.0
+(32 rows)
+
