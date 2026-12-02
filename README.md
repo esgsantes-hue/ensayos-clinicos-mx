@@ -2,10 +2,9 @@
 
 Proyecto final · **COM-12101 Bases de Datos** · Departamento Académico de Computación · agosto–diciembre 2026
 
-| Integrante | Clave única | Usuario de GitHub |
-| --- | --- | --- |
-| _(nombre)_ | _(clave)_ | _(usuario)_ |
-| _(nombre)_ | _(clave)_ | _(usuario)_ |
+**Emiliano Santes Gómez** · Clave única: **224081** · GitHub: [esgsantes-hue](https://github.com/esgsantes-hue)
+
+**Presentación final:** [PDF de 20 diapositivas](docs/presentacion/presentacion.pdf) · [verla aquí en el README](#9-presentación-final)
 
 > **En una frase.** Tomamos los 5,884 estudios clínicos con al menos una sede en México registrados en
 > ClinicalTrials.gov (un CSV de 30 columnas, 69 MB, con listas metidas en las celdas), los cargamos a
@@ -48,7 +47,8 @@ uvicorn app.main:app --port 8000                      # http://localhost:8000/do
 6. [Extras con los temas del curso](#6-extras-con-los-temas-del-curso)
 7. [API REST con FastAPI (etapa 5)](#7-api-rest-con-fastapi-etapa-5)
 8. [Replicación](#8-replicación)
-9. [Referencias](#9-referencias)
+9. [Presentación final](#9-presentación-final)
+10. [Referencias](#10-referencias)
 
 ---
 
@@ -206,6 +206,7 @@ enriquecidos → consultas analíticas con funciones de ventana, más una API pa
 │   ├── resultados/               salida de cada script SQL (texto plano)
 │   ├── figuras/                  fig01–fig08
 │   ├── er/                       diagrama E-R (PNG, SVG, DOT y Mermaid)
+│   ├── presentacion/             diapositivas de la presentación final (PDF y PNG)
 │   ├── normalizacion.md          derivación completa hasta 4NF
 │   └── diccionario_datos.md      diccionario del esquema normalizado
 └── docker-compose.yml            PostgreSQL 18 en el puerto 5423 (+ la API, opcional)
@@ -857,7 +858,58 @@ la validación sin pérdida (12 componentes «sin pérdida»).
 
 ---
 
-## 9. Referencias
+## 9. Presentación final
+
+Las 20 diapositivas de la exposición, de los datos a la API, también en
+[PDF](docs/presentacion/presentacion.pdf) y como imágenes en [`docs/presentacion/`](docs/presentacion/). Haz clic en
+una diapositiva para verla en tamaño completo.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_01.png"><img src="docs/presentacion/diapositiva_01.png" alt="Diapositiva 1: Portada" width="420"></a><br><sub>1. Portada</sub></td>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_02.png"><img src="docs/presentacion/diapositiva_02.png" alt="Diapositiva 2: La pregunta" width="420"></a><br><sub>2. La pregunta</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_03.png"><img src="docs/presentacion/diapositiva_03.png" alt="Diapositiva 3: Los datos" width="420"></a><br><sub>3. Los datos</sub></td>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_04.png"><img src="docs/presentacion/diapositiva_04.png" alt="Diapositiva 4: Cómo lo construimos" width="420"></a><br><sub>4. Cómo lo construimos</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_05.png"><img src="docs/presentacion/diapositiva_05.png" alt="Diapositiva 5: Análisis exploratorio con SQL" width="420"></a><br><sub>5. Análisis exploratorio con SQL</sub></td>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_06.png"><img src="docs/presentacion/diapositiva_06.png" alt="Diapositiva 6: Limpieza: la geografía" width="420"></a><br><sub>6. Limpieza: la geografía</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_07.png"><img src="docs/presentacion/diapositiva_07.png" alt="Diapositiva 7: Dependencias funcionales y multivaluadas" width="420"></a><br><sub>7. Dependencias funcionales y multivaluadas</sub></td>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_08.png"><img src="docs/presentacion/diapositiva_08.png" alt="Diapositiva 8: Por qué llegar a 4NF" width="420"></a><br><sub>8. Por qué llegar a 4NF</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_09.png"><img src="docs/presentacion/diapositiva_09.png" alt="Diapositiva 9: De la relación universal a 25 tablas" width="420"></a><br><sub>9. De la relación universal a 25 tablas</sub></td>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_10.png"><img src="docs/presentacion/diapositiva_10.png" alt="Diapositiva 10: El esquema en 4NF" width="420"></a><br><sub>10. El esquema en 4NF</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_11.png"><img src="docs/presentacion/diapositiva_11.png" alt="Diapositiva 11: Sin pérdida y con menos redundancia" width="420"></a><br><sub>11. Sin pérdida y con menos redundancia</sub></td>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_12.png"><img src="docs/presentacion/diapositiva_12.png" alt="Diapositiva 12: Hallazgo 1 · quién investiga" width="420"></a><br><sub>12. Hallazgo 1 · quién investiga</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_13.png"><img src="docs/presentacion/diapositiva_13.png" alt="Diapositiva 13: Hallazgo 2 · el papel de México" width="420"></a><br><sub>13. Hallazgo 2 · el papel de México</sub></td>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_14.png"><img src="docs/presentacion/diapositiva_14.png" alt="Diapositiva 14: Hallazgo 3 · dónde se investiga" width="420"></a><br><sub>14. Hallazgo 3 · dónde se investiga</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_15.png"><img src="docs/presentacion/diapositiva_15.png" alt="Diapositiva 15: Hallazgo 4 · transparencia" width="420"></a><br><sub>15. Hallazgo 4 · transparencia</sub></td>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_16.png"><img src="docs/presentacion/diapositiva_16.png" alt="Diapositiva 16: Hallazgo 5 · COVID-19" width="420"></a><br><sub>16. Hallazgo 5 · COVID-19</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_17.png"><img src="docs/presentacion/diapositiva_17.png" alt="Diapositiva 17: Lo que el motor hace por nosotros" width="420"></a><br><sub>17. Lo que el motor hace por nosotros</sub></td>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_18.png"><img src="docs/presentacion/diapositiva_18.png" alt="Diapositiva 18: API REST con FastAPI" width="420"></a><br><sub>18. API REST con FastAPI</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_19.png"><img src="docs/presentacion/diapositiva_19.png" alt="Diapositiva 19: Conclusiones" width="420"></a><br><sub>19. Conclusiones</sub></td>
+<td align="center" width="50%"><a href="docs/presentacion/diapositiva_20.png"><img src="docs/presentacion/diapositiva_20.png" alt="Diapositiva 20: Cómo replicar el proyecto" width="420"></a><br><sub>20. Cómo replicar el proyecto</sub></td>
+</tr>
+</table>
+
+---
+
+## 10. Referencias
 
 * Abiteboul, S., Hull, R. y Vianu, V. (1995). *Foundations of Databases*. Addison-Wesley. Caps. 8 (dependencias
   funcionales y de unión) y 11 (formas normales y descomposición).
